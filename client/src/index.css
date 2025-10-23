@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'Noto Sans Arabic', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-2 transition-colors duration-200;
+  }
+  
+  .btn-primary {
+    @apply btn bg-kfu-primary text-white hover:bg-kfu-800 focus:ring-kfu-500;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-gray-600 text-white hover:bg-gray-700 focus:ring-gray-500;
+  }
+  
+  .btn-outline {
+    @apply btn border-kfu-primary text-kfu-primary bg-white dark:bg-gray-800 hover:bg-kfu-50 dark:hover:bg-gray-700 focus:ring-kfu-500;
+  }
+  
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+  
+  .btn-sm {
+    @apply px-3 py-1.5 text-xs;
+  }
+  
+  .btn-lg {
+    @apply px-6 py-3 text-base;
+  }
+  
+  .input {
+    @apply block w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg shadow-sm placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-kfu-500 focus:border-kfu-500 dark:bg-gray-800 dark:text-white;
+  }
+  
+  .input-error {
+    @apply border-red-300 dark:border-red-600 focus:ring-red-500 focus:border-red-500;
+  }
+  
+  .card {
+    @apply bg-white dark:bg-gray-800 shadow-sm border border-gray-200 dark:border-gray-700 rounded-lg;
+  }
+  
+  .card-header {
+    @apply px-6 py-4 border-b border-gray-200 dark:border-gray-700;
+  }
+  
+  .card-body {
+    @apply px-6 py-4;
+  }
+  
+  .card-footer {
+    @apply px-6 py-4 border-t border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-700;
+  }
+  
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .badge-primary {
+    @apply badge bg-kfu-100 text-kfu-800 dark:bg-kfu-900 dark:text-kfu-200;
+  }
+  
+  .badge-secondary {
+    @apply badge bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-gray-200;
+  }
+  
+  .badge-success {
+    @apply badge bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200;
+  }
+  
+  .badge-warning {
+    @apply badge bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200;
+  }
+  
+  .badge-danger {
+    @apply badge bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200;
+  }
+  
+  .schedule-grid {
+    @apply grid grid-cols-6 gap-1;
+  }
+  
+  .schedule-cell {
+    @apply p-2 text-xs border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800;
+  }
+  
+  .schedule-header {
+    @apply schedule-cell bg-kfu-50 dark:bg-kfu-900 font-semibold text-center;
+  }
+  
+  .schedule-course {
+    @apply schedule-cell bg-kfu-100 dark:bg-kfu-800 text-kfu-800 dark:text-kfu-200 rounded border-kfu-200 dark:border-kfu-700;
+  }
+  
+  .loading-spinner {
+    @apply animate-spin rounded-full h-4 w-4 border-b-2 border-kfu-primary;
+  }
+  
+  .fade-in {
+    @apply animate-fade-in;
+  }
+  
+  .slide-in {
+    @apply animate-slide-in;
+  }
+  
+  .bounce-in {
+    @apply animate-bounce-in;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .rtl {
+    direction: rtl;
+  }
+  
+  .ltr {
+    direction: ltr;
+  }
+  
+  /* Arabic text support */
+  .arabic-text {
+    font-family: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+    direction: rtl;
+    text-align: right;
+  }
+  
+  /* Ensure Arabic text displays correctly in course names */
+  .course-name {
+    font-family: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+  }
+}
